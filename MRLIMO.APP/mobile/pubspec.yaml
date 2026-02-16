@@ -1,0 +1,60 @@
+name: mrmslimo
+description: Mr&Ms Limo - Premium chauffeur service mobile app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.0
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # Backend
+  supabase_flutter: ^2.0.0
+  
+  # Maps
+  google_maps_flutter: ^2.5.0
+  
+  # Media
+  image_picker: ^1.0.0
+  file_picker: ^6.0.0
+  
+  # Utilities
+  intl: ^0.18.0
+  http: ^1.1.0
+  
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+  
+  fonts:
+    - family: Helvetica
+      fonts:
+        - asset: assets/fonts/Helvetica.ttf
+        - asset: assets/fonts/Helvetica-Bold.ttf
+          weight: 700
+    
+    - family: MuseoModerno
+      fonts:
+        - asset: assets/fonts/MuseoModerno-Regular.ttf
+        - asset: assets/fonts/MuseoModerno-Bold.ttf
+          weight: 700
